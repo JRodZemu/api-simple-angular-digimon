@@ -1,0 +1,13 @@
+<ion-content>
+  <div class="contenido" *ngIf="digi.name != ''">
+    <ion-grid>
+      <ion-row class="titulo">{{ digi.name }} </ion-row>
+      <ion-row>
+        <ion-col> <img [src]="digi.img" alt="{{ digi.name }}" /> </ion-col>
+        <ion-col> {{ digi.level }} </ion-col>
+        <ion-col> {{ digi.name }} </ion-col>
+      </ion-row>
+      <ion-row class="titulo"> </ion-row>
+    </ion-grid>
+  </div>
+</ion-content>

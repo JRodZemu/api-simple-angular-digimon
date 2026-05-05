@@ -1,0 +1,20 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Perfil del Digimon!</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div>
+    <ion-list>
+      <ion-item>
+        <ion-label> Nombre - > </ion-label>
+        <ion-input type="texto" [(ngModel)]="name"></ion-input>
+      </ion-item>
+      <ion-item>
+        <ion-button ion-button (click)="get_digimon()">Buscar</ion-button>
+      </ion-item>
+    </ion-list>
+  </div>
+  <app-paint [digi]="digimon"></app-paint>
+</ion-content>
